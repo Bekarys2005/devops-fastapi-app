@@ -50,9 +50,3 @@ docker compose up --build
 http://localhost:8000
 ```
 
-AVAILABLE ENDPOINTS
-/        - application status
-/health - health check endpoint
-/env    - environment variables
-/db     - database connectivity check
-
